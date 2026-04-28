@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Basic Website - Cart</title>
+    <link rel="stylesheet" href="main.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <h1 class="logo"><i class="fas fa-shopping-cart"></i> E-Shopping</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="cart">
+                <a href="cart.html" ><i class="fas fa-shopping-cart"></i> <span class="cart-count">Cart (0)</span></a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h3>Shopping Cart</h3>
+            <div class="cart-para">
+                <p>Your shopping cart is currently empty. Start adding products to your cart and enjoy shopping with us!</p>
+                <p>Visit our <a href="products.html">Products</a> page to explore our wide range of items and add them to your cart.</p>
+            </div>
+
+            <div class="cart-container" >
+                <!-- Cart items will be dynamically added here using JavaScript -->
+                <div id="cartItemsContainer">
+
+                </div>
+                <div class="cart-summary">
+                    <h3 style="text-align:center;">Cart Summary</h3>
+                    <p style="border-bottom:1px dotted #ccc;padding-bottom:10px;">Total Items: <span id="totalItems">0</span></p>
+                    <p>Total Price: Rs.<span id="totalPrice">0.00</span></p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 E-commerce Store. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

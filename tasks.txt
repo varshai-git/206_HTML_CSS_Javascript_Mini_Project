@@ -1,0 +1,86 @@
+Hi Team, Task for the week.
+
+
+
+Mini Project: E-Commerce Website using HTML, CSS, and JavaScript
+
+You need to build a basic E-Commerce website using HTML, CSS, and JavaScript. You are allowed to refer to existing websites for design inspiration, but the implementation must be done by you.
+
+
+
+📌 Requirements
+
+Featured Products Section
+
+Display at least 6 products under the Featured Products section on the homepage.
+
+
+Product Card Design
+
+
+Each product card must contain:
+
+
+Product Image
+Product Title
+Product Price
+View Product button
+
+Product Details Page
+
+When the user clicks View Product, they should be redirected to a Product Details page.
+
+The page must display:
+
+Product Image
+Product Title
+Product Description
+Product Price
+Quantity (Qty) input field
+Add to Cart button
+
+Add to Cart Functionality
+When the user clicks Add to Cart, the selected product should be added to the Cart page.
+
+The cart should display:
+Product Name
+Product Price
+Quantity
+Total price for that product (Price × Quantity)
+
+Cart Page
+The cart page should display all added products.
+It must also show the Grand Total, which is the sum of all product totals.
+
+Website Pages
+
+Create the following separate pages:
+
+Home Page
+Products Page (display all available products)
+Cart Page
+Contact Page
+Offers Page
+
+Contact Page
+
+The contact page can be static and should include:
+Address
+Phone number
+Email
+
+Offers Page
+
+This page can also be static and should display current offers or discounts.
+
+
+✅ Technology to use
+
+HTML
+CSS
+JavaScript (Vanilla JS)
+
+✅ Optional Enhancements
+
+Use localStorage to store cart data.
+Add basic styling and a responsive layout.

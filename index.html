@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Basic Website</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <h1 class="logo"><i class="fas fa-shopping-cart"></i> E-Shopping</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="cart">
+                <a href="cart.html" ><i class="fas fa-shopping-cart"></i> <span class="cart-count">Cart (0)</span></a>
+            </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="banner">
+                <h1>Welcome to E-Shopping</h1>
+                <p>Your one-stop shop for all your needs!</p>
+            </div>
+            <h2>Featured Products</h2>
+            <div class="product-container">
+                <div class="product">
+                    <div class="product-header">
+                        <img class="product-image" src="images/branded-bag.jfif" alt="Product 1">
+                    </div>
+                    <div class="product-body">
+                        <p>Travel Bag</p>
+                        <p>Price:3000</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-header">
+                        <img class="product-image" src="images/branded-trolley.jfif" alt="Product 2">
+                    </div>
+                    <div class="product-body">
+                        <p class="title">Trolley</p>
+                        <p class="price">Price: 7000</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-header">
+                        <img class="product-image" src="images/branded-bag2.jfif" alt="Product 1">
+                    </div>
+                    <div class="product-body">
+                        <p>Leather Bag</p>
+                        <p>Price: 4000</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-header">
+                        <img class="product-image" src="images/branded-luggage.jfif" alt="Product 1">
+                    </div>
+                    <div class="product-body">
+                        <p>Luggage</p>
+                        <p>Price: 10000</p>
+                    </div>
+                </div>
+            </div>
+            
+        </section>  
+        <section>
+            <h2>Products</h2>
+            <div class="product-container" id="few_products">
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 E-commerce Store. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
